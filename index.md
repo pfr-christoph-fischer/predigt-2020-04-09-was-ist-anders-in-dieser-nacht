@@ -9,7 +9,7 @@ summary: "Aus dem alten Fest der Befreiung macht Jesus noch einmal ein ganz neue
 source: pfarrplaner
 source_id: "6@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Was ist anders in dieser Nacht?\"."
-audio: audio.mp3
+audio: was-ist-anders-in-dieser-nacht.mp3
 audio_duration: "16:05"
 legacy_id: 6
 events:
